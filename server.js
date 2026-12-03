@@ -2,7 +2,7 @@
 // Käivitamine: node server.js   (port: keskkonnamuutuja PORT, vaikimisi 3000)
 const http = require('node:http');
 
-const PORT = Number(process.env.PORT) || 3000;
+const PORT = Number(process.env.PORT) || 3026;
 
 // Andmed hoitakse mälus – taaskäivitusel kaovad (vt 3. kohtumise kodutöö)
 let notes = [{ id: 1, text: 'Tere, maailm!' }];
